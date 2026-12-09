@@ -6,10 +6,7 @@ except ImportError:
 VOWELS = ('a' ,'e' , 'i' , 'o' , 'u' , 'y')
 
 def main():
-    print(''' Igpay Atinlay (Pig Latin)
-By AI Sweigart al@inventwithpython.com
-
-Enter your messege:''')
+    print("Enter your messege: ")
     pigLatin = englishToPigLatin(input('> '))
 
     print(pigLatin)
